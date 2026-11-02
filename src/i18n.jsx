@@ -34,7 +34,7 @@ export const dictionary = {
     errNameRequired: 'Please enter your name.',
     errTooMany: 'Too many attempts. Please try again later.',
     errGeneric: 'Something went wrong. Please try again.',
-    appTitle: 'GWF Quality Notification',
+    appTitle: 'Quality Notification',
     landingTitle: 'Quality Notification',
     landingSub: 'Form DL05-F0987 (intern & extern)',
     landingText:
@@ -282,7 +282,7 @@ export const dictionary = {
     errNameRequired: 'Bitte Namen eingeben.',
     errTooMany: 'Zu viele Versuche. Bitte später erneut versuchen.',
     errGeneric: 'Etwas ist schiefgelaufen. Bitte erneut versuchen.',
-    appTitle: 'GWF Qualitätsmeldung',
+    appTitle: 'Qualitätsmeldung',
     landingTitle: 'Qualitätsmeldung',
     landingSub: 'Formular DL05-F0987 (intern & extern)',
     landingText:
